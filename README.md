@@ -1,4 +1,5 @@
-# Smart Watering System
+# Smart Watering System with Internet of Things
+
 
 An intelligent IoT-based automatic plant watering system that uses machine learning to predict when plants need water based on temperature and humidity sensors.
 
@@ -143,3 +144,4 @@ For issues, questions, or suggestions, please open an issue on GitHub.
 ---
 
 **Last Updated**: February 2026
+
